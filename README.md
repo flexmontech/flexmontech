@@ -1,3 +1,8 @@
+@Flexmon Intellectual Property © FLEXMON LLC. **www.info@flexmon.tech.**  
+All rights reserved. Intellectual proprietary work, do not copy without prior written permission or signed contract.
+
+---
+
 # FLEXMON LLC
 
 **Technology + AI solutions for small and medium-sized businesses.**
@@ -55,5 +60,3 @@ iDrink by Zipoura is a hospitality-focused digital product for customer engageme
 
 ---
 
-@Flexmon Intellectual Property © FLEXMON LLC. All rights reserved.  
-Proprietary work. Do not copy without prior written permission or signed contract.

@@ -4,11 +4,11 @@
 
 **Technology + AI solutions for small and medium-sized businesses.**
 
-FLEXMON LLC is an Illinois-based technology and consulting business delivering practical digital solutions, AI-enabled applications, workflow automation, healthcare IT support and web development.
+FLEXMON LLC is an Illinois based technology and consulting business delivering practical digital solutions, AI enabled applications, workflow automation, healthcare IT support and web development.
 
 ## What we do
 
-- **AI and automation** — AI-enabled tools, agents and workflow automation.
+- **AI and automation** — AI enabled tools, agents and workflow automation.
 - **Healthcare IT** — healthcare informatics, digital operations and technology delivery.
 - **Web design and development** — business websites, web applications and digital experiences.
 - **Business applications** — practical tools for lead generation, customer engagement and operations.

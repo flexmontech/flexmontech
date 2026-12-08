@@ -1,61 +1,61 @@
-@Flexmon Intellectual Property © FLEXMON LLC. **www.info@flexmon.tech.**  
-All rights reserved. Intellectual proprietary work, do not copy without prior written permission or signed contract.
-
----
+@Flexmon Intellectual Property © FLEXMON LLC. All rights reserved. Proprietary work. Do not copy without prior written permission or signed contract.
 
 # FLEXMON LLC
 
 **Technology + AI solutions for small and medium-sized businesses.**
 
-FLEXMON LLC is an Illinois based technology and consulting business delivering practical digital solutions, AI-enabled applications, workflow automation, healthcare IT support and web development.
+FLEXMON LLC is an Illinois-based technology and consulting business delivering practical digital solutions, AI-enabled applications, workflow automation, healthcare IT support and web development.
 
 ## What we do
-- **AI and automation** — AI-enabled tools, agents and workflow automation
-- **Healthcare IT** — healthcare informatics, digital operations and technology delivery
-- **Web design and development** — business websites, web applications and digital experiences
-- **Business applications** — practical tools for lead generation, customer engagement and operations
-- **Branding and digital marketing** — logos, social content and promotional assets
 
-## Selected websites and products
+- **AI and automation** — AI-enabled tools, agents and workflow automation.
+- **Healthcare IT** — healthcare informatics, digital operations and technology delivery.
+- **Web design and development** — business websites, web applications and digital experiences.
+- **Business applications** — practical tools for lead generation, customer engagement and operations.
+- **Branding and digital content** — visual identity and promotional materials.
 
-### [FLEXMON](https://flexmon.tech)
-The FLEXMON flagship website introduces the company's technology, AI and digital services, with a website chat agent to help visitors find information and understand available support. It reduces the friction of initial enquiries.
+## Selected applications and products
 
-### [AI FlexConnect](https://aiflexconnect.lovable.app)
-AI FlexConnect is a web application concept designed to bring AI work opportunities, training platforms and learning resources into one discovery experience. It addresses the challenge of searching across scattered sources; the public version currently showcases the front-end experience with sample content.
+### [MI Academy Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
+Sales intelligence MVP for identifying, assessing and managing potential corporate training opportunities.
+
+### [Axton LeadGen](https://github.com/flexmontech/iDrinkSalesLead)
+Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation.
 
 ### [OceanHQ](https://oceanhq.lovable.app)
-OceanHQ is an AI workspace for chat-based tasks, live search, lead generation, document retrieval and client searches. It brings conversational interaction, tool-assisted workflows and access to information into one workspace, reducing the need to switch between separate tools.
-[View the live OceanHQ demo](https://oceanhq.lovable.app) · [View the OceanHQ project repository](https://github.com/flexmontech/kinetiqtrade)
+AI-assisted workspace for local-business prospecting, tailored website demos, lead tracking and sales follow-up. [GitHub repository](https://github.com/flexmontech/OceanHQ).
 
-### [Plutonium31 – Lead Generation](https://github.com/flexmontech/legeseb-phase-1-foundation)
-Plutonium31 is a configurable lead-generation and lead-management application for organising prospects, campaigns, qualification and editable outreach drafts. It helps small businesses bring scattered prospect information and follow-up preparation into a more structured workflow. The GitHub repository retains its original Legeseb-based URL for continuity.
-[View the live Plutonium31 demo](https://plutonium31.lovable.app)
+### [Plutonium31](https://plutonium31.lovable.app)
+Configurable lead-generation and lead-management application with prospect workflows, qualification, CSV import and editable outreach drafts. [GitHub repository](https://github.com/flexmontech/Plutonium31).
 
-### [TrustCare Sales Agent](https://github.com/flexmontech/trustcare)
-TrustCare is a sales support agent built with cto.new for a healthcare services organisation. It provides a lead-generation workspace intended to help organise enquiries and support follow-up, reducing manual enquiry administration while keeping decisions and external communications under human control.
-[View the TrustCare lead-generation demo](https://a7e68b7db624acfc890b6b0ca3c3d222.cto.site/leads)
+### [AI FlexConnect](https://aiflexconnect.lovable.app)
+AI work and learning discovery interface bringing training opportunities, platforms and resources into one experience. The public version is a front-end showcase with sample content. [GitHub repository](https://github.com/flexmontech/aiflexconnect-0183748c).
+
+### [Rhodium10](https://github.com/flexmontech/Rhodium10)
+Receivables-management interface concept for invoice visibility, customer balances, collection activity and reminder drafting.
+
+### [HolidayWallet](https://github.com/flexmontech/HolidayWallet)
+Holiday budgeting and gift-planning MVP with budget allocation, expense tracking and a January savings reset.
+
+## Selected client and delivery work
+
+### [FLEXMON website](https://flexmon.tech)
+Company website introducing FLEXMON's technology, AI and digital services, with a website chat agent to support visitor enquiries.
 
 ### [TABs Behavioral Health](https://www.tabsbehavioralhealthservices.com/)
-FLEXMON delivered the TABs Behavioral Health website and supporting brand assets, including logo and social-media promotional materials. The website gives the organisation a clear digital presence where visitors can learn about its services and find a route to make contact.
+Website delivery and supporting brand assets, including logo and social-media promotional materials.
 
 ### [iDrink by Zipoura](https://idrinkapp.com)
-iDrink by Zipoura is a hospitality-focused digital product for customer engagement and business growth. FLEXMON led the web-front-end delivery and technical coordination of the mobile-app development, testing and app-store release, helping bring the product to market across web and mobile.
+Hospitality-focused digital product. FLEXMON led web-front-end delivery and technical coordination of mobile-app development, testing and app-store release.
 
-## Selected public GitHub projects
+## Portfolio notes
 
-- [OceanHQ](https://oceanhq.lovable.app) — live AI workspace for chat-based tasks, search, lead generation and document retrieval · [GitHub repository](https://github.com/flexmontech/kinetiqtrade)
-- [AI FlexConnect](https://github.com/flexmontech/aiflexconnect-0183748c) — AI work and learning discovery interface
-- [Plutonium31](https://github.com/flexmontech/legeseb-phase-1-foundation) — configurable lead-generation and management application
-- [TrustCare](https://github.com/flexmontech/trustcare) — healthcare sales-support and lead-generation agent
+The portfolio includes application concepts, demonstrations, working MVPs and client delivery work. Each project README describes its current scope and limitations. A live demo or public repository should not be interpreted as evidence that every feature is production-ready.
 
-**Project status:** These examples include live websites, working MVP and client hand-off web apps. Each repository describes its current scope and limitations; not every feature shown or described should be interpreted as a production deployment.
+Some client work and internal projects are not public repositories and are intentionally not listed as public source-code projects.
 
 ## Contact
 
 - Website: [flexmon.tech](https://flexmon.tech)
 - Email: [info@flexmon.tech](mailto:info@flexmon.tech)
 - GitHub: [github.com/flexmontech](https://github.com/flexmontech)
-
----
-

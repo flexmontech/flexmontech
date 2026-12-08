@@ -48,6 +48,9 @@ Website delivery and supporting brand assets, including logo and social-media pr
 ### [iDrink by Zipoura](https://idrinkapp.com)
 Hospitality-focused digital product. FLEXMON led web-front-end delivery and technical coordination of mobile-app development, testing and app-store release.
 
+### FLEXMON Media
+Web branding, promotional videos, logos, marketing artefacts and avatar content for various clients.
+
 ## Portfolio notes
 
 The portfolio includes production ready applications, Client delivered MVW, Sign-off work of activation.      Each project README describes its actual status and scope. A public repository or live application link should not be interpreted as evidence that every project has been activated for client operations.

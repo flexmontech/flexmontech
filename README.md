@@ -19,20 +19,20 @@ FLEXMON LLC is an Illinois-based technology and consulting business delivering p
 ### [MI Academy Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
 Sales intelligence MVP for identifying, assessing and managing potential corporate training opportunities.
 
-### [iDrinkSalesLead](https://github.com/flexmontech/iDrinkSalesLead)
-Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation.
+### [Axton LeadGen — Live application](https://axton-lead-gen.ai.studio)
+Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation. [GitHub repository](https://github.com/flexmontech/iDrinkSalesLead).
 
-### [OceanHQ](https://oceanhq.lovable.app)
+### [OceanHQ — Live application](https://oceanhq.lovable.app)
 AI-assisted workspace for local-business prospecting, tailored website demos, lead tracking and sales follow-up. [GitHub repository](https://github.com/flexmontech/OceanHQ).
 
-### [Plutonium31](https://plutonium31.lovable.app)
+### [Plutonium31 — Live application](https://plutonium31.lovable.app)
 Configurable lead-generation and lead-management application with prospect workflows, qualification, CSV import and editable outreach drafts. [GitHub repository](https://github.com/flexmontech/Plutonium31).
 
-### [AI FlexConnect](https://aiflexconnect.lovable.app)
+### [AI FlexConnect — Live application](https://aiflexconnect.lovable.app)
 AI work and learning discovery interface bringing training opportunities, platforms and resources into one experience. The public version is a front-end showcase with sample content. [GitHub repository](https://github.com/flexmontech/aiflexconnect-0183748c).
 
-### [Rhodium10](https://github.com/flexmontech/Rhodium10)
-Receivables-management interface concept for invoice visibility, customer balances, collection activity and reminder drafting.
+### [Rhodium10 — Live application](https://rhodium10.ai.studio)
+Receivables-management interface concept for invoice visibility, customer balances, collection activity and reminder drafting. [GitHub repository](https://github.com/flexmontech/Rhodium10).
 
 ### [HolidayWallet](https://github.com/flexmontech/HolidayWallet)
 Holiday budgeting and gift-planning MVP with budget allocation, expense tracking and a January savings reset.

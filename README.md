@@ -16,8 +16,8 @@ FLEXMON LLC is an Illinois-based technology and consulting business delivering p
 
 ## Selected applications and products
 
-### [MI Academy Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
-Sales intelligence MVP for identifying, assessing and managing potential corporate training opportunities.
+### [MI Consulting Academy — Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
+Production-ready sales intelligence web application with live prospect searches and worldwide company discovery. The application has a usable web address; add its confirmed URL here when supplied.
 
 ### [Axton LeadGen — Live application](https://axton-lead-gen.ai.studio)
 Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation. [GitHub repository](https://github.com/flexmontech/iDrinkSalesLead).
@@ -32,7 +32,7 @@ Configurable lead-generation and lead-management application with prospect workf
 AI work and learning discovery interface bringing training opportunities, platforms and resources into one experience. The public version is a front-end showcase with sample content. [GitHub repository](https://github.com/flexmontech/aiflexconnect-0183748c).
 
 ### [Rhodium10 — Live application](https://rhodium10.ai.studio)
-Receivables-management interface concept for invoice visibility, customer balances, collection activity and reminder drafting. [GitHub repository](https://github.com/flexmontech/Rhodium10).
+Production-ready receivables and revenue-operations application with working search, Google API, Tavily API and lead-generation functions. Awaiting client activation and payment. [GitHub repository](https://github.com/flexmontech/Rhodium10).
 
 ### [HolidayWallet](https://github.com/flexmontech/HolidayWallet)
 Holiday budgeting and gift-planning MVP with budget allocation, expense tracking and a January savings reset.
@@ -50,7 +50,7 @@ Hospitality-focused digital product. FLEXMON led web-front-end delivery and tech
 
 ## Portfolio notes
 
-The portfolio includes application concepts, demonstrations, working MVPs and client delivery work. Each project README describes its current scope and limitations. A live demo or public repository should not be interpreted as evidence that every feature is production-ready.
+The portfolio includes production-ready applications, working MVPs and client delivery work at different stages of activation. Each project README describes its actual status and scope. A public repository or live application link should not be interpreted as evidence that every project has been activated for client operations.
 
 Some client work and internal projects are not public repositories and are intentionally not listed as public source-code projects.
 

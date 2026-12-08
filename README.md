@@ -19,7 +19,7 @@ FLEXMON LLC is an Illinois-based technology and consulting business delivering p
 ### [MI Academy Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
 Sales intelligence MVP for identifying, assessing and managing potential corporate training opportunities.
 
-### [Axton LeadGen](https://github.com/flexmontech/iDrinkSalesLead)
+### [iDrinkSalesLead](https://github.com/flexmontech/iDrinkSalesLead)
 Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation.
 
 ### [OceanHQ](https://oceanhq.lovable.app)

@@ -17,7 +17,7 @@ FLEXMON LLC is an Illinois based technology and consulting business delivering p
 ## Selected applications and products
 
 ### [MI Consulting Academy — Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
-Production-ready sales intelligence web application with live prospect searches and worldwide company discovery. The application has a usable web address; add its confirmed URL here when supplied.
+Production-ready sales intelligence web application with live prospect searches and worldwide company discovery. The application has a usable web address.
 
 ### [iDrink Sales Lead ](https://axton-lead-gen.ai.studio)
 Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation. [GitHub repository](https://github.com/flexmontech/iDrinkSalesLead).

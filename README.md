@@ -16,22 +16,22 @@ FLEXMON LLC is an Illinois based technology and consulting business delivering p
 
 ## Selected applications and products
 
-### [MI Consulting Academy — Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
+### [MI Consulting Academy - Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
 Production-ready sales intelligence web application with live prospect searches and worldwide company discovery. The application has a usable web address.
 
-### [iDrink Sales Lead ](https://axton-lead-gen.ai.studio)
+### [iDrink Sales Lead - Lead Gen Intelligence](https://axton-lead-gen.ai.studio)
 Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation. [GitHub repository](https://github.com/flexmontech/iDrinkSalesLead).
 
-### [Ocean HQ](https://oceanhq.lovable.app)
+### [Ocean HQ - Web Prospect Intellegence](https://oceanhq.lovable.app)
 AI-assisted workspace for local-business prospecting, tailored website demos, lead tracking and sales follow-up. [GitHub repository](https://github.com/flexmontech/OceanHQ).
 
-### [Plutonium 31](https://plutonium31.lovable.app)
+### [Plutonium 31 - Professional Services Lead Sales Agent](https://plutonium31.lovable.app)
 Configurable lead-generation and lead-management application with prospect workflows, qualification, CSV import and editable outreach drafts. [GitHub repository](https://github.com/flexmontech/Plutonium31).
 
-### [AI Flex Connect](https://aiflexconnect.lovable.app)
+### [AI Flex Connect - AI Educational Tutoring Platform](https://aiflexconnect.lovable.app)
 AI work and learning discovery interface bringing training opportunities, platforms and resources into one experience. The public version is a front-end showcase with sample content. [GitHub repository](https://github.com/flexmontech/aiflexconnect-0183748c).
 
-### [Rhodium 10](https://rhodium10.ai.studio)
+### [Rhodium 10 - Invoice & Receivables Intelligence](https://rhodium10.ai.studio)
 Production-ready receivables and revenue-operations application with working search, Google API, Tavily API and lead-generation functions. Awaiting client activation and payment. [GitHub repository](https://github.com/flexmontech/Rhodium10).
 
 ### [Holiday Wallet](https://github.com/flexmontech/HolidayWallet)
@@ -40,21 +40,20 @@ Holiday budgeting and gift-planning MVP with budget allocation, expense tracking
 ## Selected client and delivery work
 
 ### [FLEXMON website](https://flexmon.tech)
-Company website introducing FLEXMON's technology, AI and digital services, with a website chat agent to support visitor enquiries.
+Company website introducing FLEXMON's technology, AI and digital services. Chat agent to support visitor enquiries.
 
 ### [TABs Behavioral Health](https://www.tabsbehavioralhealthservices.com/)
-Website delivery and supporting brand assets, including logo and social-media promotional materials.
+Website delivery and supporting of brand assets, including logo and social media promotional materials.
 
 ### [iDrink by Zipoura](https://idrinkapp.com)
-Hospitality-focused digital product. FLEXMON led web-front-end delivery and technical coordination of mobile-app development, testing and app-store release.
+Hospitality focused digital product. FLEXMON led web front-end delivery and technical coordination of mobile app development, testing and app store release.
 
 ### FLEXMON Media
 Web branding, promotional videos, logos, marketing artefacts and avatar content for various clients.
 
 ## Portfolio notes
 
-The portfolio includes production ready applications, Client delivered MVW, Sign-off work of activation.      Each project README describes its actual status and scope. A public repository or live application link should not be interpreted as evidence that every project has been activated for client operations.
-
+The portfolio includes production ready applications, Client delivered MVW, Sign-off work of activation. Each project README describes its actual status and scope. A public repository or live application link might still be awaiting client activation.
 Some client work and internal projects are not public repositories and are intentionally not listed as public source code projects.
 
 ## Contact

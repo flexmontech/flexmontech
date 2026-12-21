@@ -1,69 +1,98 @@
 <p align="center">
-  <img src="assets/flexmon-banner.png"
-       width="100%"
-       alt="Flexmon Tech — Tech + AI. The Future.">
+  <img src="assets/flexmon-banner.png" width="100%" alt="Flexmon Tech — Tech + AI. The Future.">
 </p>
 
-@Flexmon Intellectual Property © FLEXMON LLC. All rights reserved. Proprietary work. Do not copy without prior written permission or signed contract.
+<div align="center">
 
-# FLEXMON LLC
+# FLEXMON TECH
 
-**Technology + AI solutions for small and medium-sized businesses.**
+### Tech + AI. The Future.
 
-FLEXMON LLC is an Illinois based technology and consulting business delivering practical digital solutions, AI enabled applications, workflow automation, healthcare IT support and web development.
+**Practical Technology. Intelligent Solutions. Business Growth.**
 
-## What we do
+</div>
 
-- **AI and automation** — AI enabled tools, agents and workflow automation.
-- **Healthcare IT** — healthcare informatics, digital operations and technology delivery.
-- **Web design and development** — business websites, web applications and digital experiences.
-- **Business applications** — practical tools for lead generation, customer engagement and operations.
-- **Branding and digital content** — visual identity and promotional materials.
+**Flexmon Tech** is an emerging technology and AI solutions company based in Illinois, USA, helping small and medium-sized businesses modernise, innovate and grow through practical digital solutions.
 
-## Selected applications and products
+We combine software development, artificial intelligence, automation and technology consultancy to turn business challenges into opportunities.
 
-### [MI Consulting Academy - Sales Intelligence](https://github.com/flexmontech/miconsultingacademy)
-Production-ready sales intelligence web application with live prospect searches and worldwide company discovery. The application has a usable web address.
+<div align="center">
 
-### [iDrink Sales Lead - Lead Gen Intelligence](https://axton-lead-gen.ai.studio)
-Hospitality and nightlife prospecting workspace for lead discovery, imports, qualification and outreach preparation. [GitHub repository](https://github.com/flexmontech/iDrinkSalesLead).
+**Small company. Big vision. Technology without boundaries.**
 
-### [Ocean HQ - Web Prospect Intellegence](https://oceanhq.lovable.app)
-AI-assisted workspace for local-business prospecting, tailored website demos, lead tracking and sales follow-up. [GitHub repository](https://github.com/flexmontech/OceanHQ).
+🌐 [flexmon.tech](https://flexmon.tech) &nbsp; | &nbsp; 📍 Illinois, USA &nbsp; | &nbsp; 🌎 USA & International Markets
 
-### [Plutonium 31 - Professional Services Lead Sales Agent](https://plutonium31.lovable.app)
-Configurable lead-generation and lead-management application with prospect workflows, qualification, CSV import and editable outreach drafts. [GitHub repository](https://github.com/flexmontech/Plutonium31).
+</div>
 
-### [AI Flex Connect - AI Educational Tutoring Platform](https://aiflexconnect.lovable.app)
-AI work and learning discovery interface bringing training opportunities, platforms and resources into one experience. The public version is a front-end showcase with sample content. [GitHub repository](https://github.com/flexmontech/aiflexconnect-0183748c).
+---
 
-### [Rhodium 10 - Invoice & Receivables Intelligence](https://rhodium10.ai.studio)
-Production-ready receivables and revenue-operations application with working search, Google API, Tavily API and lead-generation functions. Awaiting client activation and payment. [GitHub repository](https://github.com/flexmontech/Rhodium10).
+## WHAT WE DO
 
+We deliver practical technology solutions that help businesses work smarter, connect better and grow.
 
-## Coming Apps - [Holiday Wallet] | [Sap HQ] | [Medallion XXL] |
+| Our Capabilities | What We Deliver |
+|---|---|
+| **Web Development** | Business websites, web applications and digital platforms |
+| **Artificial Intelligence** | AI agents, intelligent assistants and business automation |
+| **Custom Software** | Business applications, integrations and digital tools |
+| **SMB Solutions** | Technology consultancy, process improvement and digital transformation |
+| **Creative Technology** | Branding, digital media and promotional content |
 
-## Selected client and delivered work. Fully functional web apps
+## OUR MISSION
 
-### [FLEXMON Tech](https://flexmon.tech)
-Company website for FLEXMON's technology, AI and digital services. Chat agent to support visitor enquiries.
+To make intelligent, accessible and innovative technology work for businesses of every size.
 
-### [TABs Behavioral Health](https://www.tabsbehavioralhealthservices.com/)
-Website delivery and supporting of brand assets, including logo and social media promotional materials.
+We believe smaller businesses should have access to the same opportunities created by modern technology and AI, without the complexity and costs traditionally associated with enterprise solutions.
 
-### [iDrink by Zipoura](https://idrinkapp.com)
-Hospitality focused digital product. FLEXMON led web front-end delivery and technical coordination of mobile app development, testing and app store release.
+## OUR VISION
 
-### FLEXMON Media
-Web branding, promotional videos, logos, marketing artefacts and avatar content for various clients.
+To build a forward-thinking technology company combining professional services, intelligent applications and scalable digital products.
 
-## Portfolio notes
+Our focus is on practical innovation, commercial value, sustainable growth and technology that solves real problems.
 
-The portfolio includes production ready applications, Client delivered MVW, Sign-off work of activation. Each project README describes its actual status and scope. A public repository or live application link might still be awaiting client activation.
-Some client work and internal projects are not public repositories and are intentionally not listed as public source code projects.
+## TECHNOLOGY
 
-## Contact
+Our development capabilities include:
 
-- Website: [flexmon.tech](https://flexmon.tech)
-- Email: [info@flexmon.tech](mailto:info@flexmon.tech)
-- GitHub: [github.com/flexmontech](https://github.com/flexmontech)
+- **Web:** HTML5 | CSS3 | JavaScript | React | Node.js
+- **AI & Automation:** AI platforms | LLMs | AI APIs | Intelligent workflows
+- **Integration:** REST APIs | Databases | Cloud platforms | Business systems
+
+We select technologies according to project requirements, functionality and scalability.
+
+---
+
+## SMALL COMPANY. THINKING BIG.
+
+Flexmon is building practical solutions today and developing the technology opportunities of tomorrow.
+
+We welcome opportunities to work with:
+
+- Businesses seeking web, software and AI solutions.
+- Strategic technology and commercial partners.
+- Investors and organisations interested in emerging technology businesses.
+- Developers and innovators interested in collaboration.
+
+**Professional thinking. Practical solutions. Ambitious innovation.**
+
+## LET'S BUILD SOMETHING MEANINGFUL.
+
+🌐 **Website:** [https://flexmon.tech](https://flexmon.tech)
+
+📧 **Business enquiries:** [info@flexmon.tech](mailto:info@flexmon.tech)
+
+**Client Projects | Strategic Partnerships | Technology Collaboration | Funding Opportunities**
+
+---
+
+<div align="center">
+
+**FLEXMON TECH — Tech + AI. The Future.**
+
+*Small company. Big vision. Technology without boundaries.*
+
+</div>
+
+---
+
+<p align="center"><sub>@Flexmon Intellectual Property © FLEXMON LLC. All rights reserved.</sub></p>

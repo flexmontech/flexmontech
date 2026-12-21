@@ -34,7 +34,9 @@ AI work and learning discovery interface bringing training opportunities, platfo
 ### [Rhodium 10 - Invoice & Receivables Intelligence](https://rhodium10.ai.studio)
 Production-ready receivables and revenue-operations application with working search, Google API, Tavily API and lead-generation functions. Awaiting client activation and payment. [GitHub repository](https://github.com/flexmontech/Rhodium10).
 
-### [Holiday Wallet] | [Sap HQ] | [Medallion XXL] |
+
+###Coming Apps - [Holiday Wallet] | [Sap HQ] | [Medallion XXL] |
+
 
 ## Selected client and delivered work. Fully functional web apps
 

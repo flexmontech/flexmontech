@@ -39,7 +39,7 @@ Production-ready receivables and revenue-operations application with working sea
 
 ## Selected client and delivered work. Fully functional web apps
 
-### [FLEXMON website](https://flexmon.tech)
+### [FLEXMON Tech](https://flexmon.tech)
 Company website for FLEXMON's technology, AI and digital services. Chat agent to support visitor enquiries.
 
 ### [TABs Behavioral Health](https://www.tabsbehavioralhealthservices.com/)

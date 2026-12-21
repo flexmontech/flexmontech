@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/flexmon-banner.png"
+       width="100%"
+       alt="Flexmon Tech — Tech + AI. The Future.">
+</p>
+
 @Flexmon Intellectual Property © FLEXMON LLC. All rights reserved. Proprietary work. Do not copy without prior written permission or signed contract.
 
 # FLEXMON LLC

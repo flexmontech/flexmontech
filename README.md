@@ -26,7 +26,7 @@ We combine software development, artificial intelligence, automation and technol
 </div>
 
 <p align="center"><sub>@Flexmon Intellectual Property © FLEXMON LLC. All rights reserved.</sub></p>
----
+
 ## WHAT WE DO
 
 We deliver practical technology solutions that help businesses work smarter, connect better and grow.
